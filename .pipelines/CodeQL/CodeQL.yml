@@ -3,7 +3,7 @@
 
 name: CodeQL CBL-Mariner repository
 
-trigger: none
+trigger: none 
 
 resources:
   repositories:
